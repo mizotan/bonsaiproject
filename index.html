@@ -6,7 +6,7 @@
   <title>BONSAI PROJECT — 盆栽企画 Official Portal</title>
 
   <!-- 1. 基本SEO・クローラー制御 -->
-  <meta name="description" content="BONSAI PROJECT（盆栽企画）公式ポータルサイト。「日本より AI をこめて」をテーマに、妖怪百物語 百鬼夜行（Youkai 100 Stories）、Onomatopoeia Station（オノマトペステーション）、ゴーストサーチカメラ（Ghost Search Camera）、ハロウィンくじ（Halloween lucky draw）、タダノメモナリ（memo-nari）などの独創的なエンターテインメント・実用アプリを開発・発信するクリエイティブスタジオ。">
+  <meta name="description" content="BONSAI PROJECT（盆栽企画）公式ポータルサイト。「日本より AI をこめて」をテーマに、Ghost Search Camera、Halloween lucky draw、Daphne、Pi-po Ver.98、City Pop Tune、妖怪百物語 百鬼夜行、Onomatopoeia Station、タダノメモナリなどの独創的なAndroidアプリを開発・発信するクリエイティブスタジオ。">
   <meta name="keywords" content="盆栽企画,BONSAI PROJECT,妖怪百物語,百鬼夜行,Onomatopoeia Station,オノマトペステーション,OMP,Ghost Search Camera,ゴーストサーチカメラ,Halloween lucky draw,ハロウィンくじ,Daphne,Pi-po Ver.98,City Pop Tune,タダノメモナリ,memo-nari,アプリ開発,個人開発,Androidアプリ">
   <meta name="author" content="BONSAI PROJECT (盆栽企画)">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -60,7 +60,10 @@
         "publisher": {
           "@id": "https://mizotan.github.io/bonsaiproject/#organization"
         },
-        "inLanguage": ["ja", "en"]
+        "inLanguage": [
+          "ja",
+          "en"
+        ]
       },
       {
         "@type": "SoftwareApplication",
@@ -81,9 +84,57 @@
       {
         "@type": "SoftwareApplication",
         "name": "Halloween lucky draw",
-        "alternateName": "ハロウィンくじ",
+        "alternateName": "ハロウィン ラッキー ドロー",
         "url": "https://mizotan.github.io/halloweenluckydraw/",
         "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Android",
+        "author": {
+          "@id": "https://mizotan.github.io/bonsaiproject/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Daphne ~ Flowers Human",
+        "alternateName": "ダフネ ～花人",
+        "url": "https://mizotan.github.io/daphne/",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "Android",
+        "author": {
+          "@id": "https://mizotan.github.io/bonsaiproject/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Pi-po Ver.98",
+        "alternateName": "ピポ！バージョン98",
+        "url": "https://mizotan.github.io/pipo98/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Android",
+        "author": {
+          "@id": "https://mizotan.github.io/bonsaiproject/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "JPY"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "City Pop Tune",
+        "alternateName": "シティポップ チューン",
+        "url": "https://mizotan.github.io/citypoptune/",
+        "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Android",
         "author": {
           "@id": "https://mizotan.github.io/bonsaiproject/#organization"
@@ -558,6 +609,145 @@
       color: #008800;
       letter-spacing: 0.05em;
     }
+
+    /* アプリ一覧の共通案内 */
+    .apps-guide-note {
+      font-size: 12px;
+      color: #00cc33;
+      background: rgba(0, 25, 0, 0.35);
+      border-left: 3px solid #00FF00;
+      padding: 10px 14px;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    /* カード内2ステップ（すっきり型） */
+    .card-test-flow {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed rgba(0, 255, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card-test-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+      min-width: 0;
+    }
+    .card-link-btn-sub {
+      color: #00cc33;
+      text-decoration: none;
+      border: 1px dashed rgba(0, 255, 0, 0.65);
+      padding: 7px 12px;
+      display: inline-block;
+      border-radius: 4px;
+      font-size: 12px;
+      background: rgba(0, 0, 0, 0.75);
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .card-link-btn-sub:hover, .card-link-btn-sub:active {
+      background: #002200;
+      color: #00FF00;
+      border-color: #00FF00;
+    }
+    .card-link-btn-primary {
+      color: #00FF00;
+      text-decoration: none;
+      border: 1px solid #00FF00;
+      padding: 9px 14px;
+      display: inline-block;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: bold;
+      background: #001a00;
+      box-shadow: 0 0 8px rgba(0, 255, 0, 0.35);
+      transition: background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card-link-btn-primary:hover, .card-link-btn-primary:active {
+      background: #003300;
+      box-shadow: 0 0 14px rgba(0, 255, 0, 0.8);
+    }
+    .card-test-qr {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      gap: 4px;
+    }
+    .card-test-qr img {
+      width: 100px;
+      height: 100px;
+      border-radius: 4px;
+      border: 1px solid rgba(0, 255, 0, 0.35);
+      background: #ffffff;
+      padding: 3px;
+    }
+    .card-test-qr-label {
+      font-size: 10px;
+      color: #00aa22;
+      letter-spacing: 0.03em;
+    }
+
+    /* 先行モニター募集のQRコードエリア */
+    .monitor-qr-wrap {
+      margin: 14px auto 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .monitor-qr {
+      width: 120px;
+      height: 120px;
+      border-radius: 6px;
+      border: 1px solid rgba(0, 255, 0, 0.5);
+      background: #ffffff;
+      padding: 4px;
+      box-shadow: 0 0 10px rgba(0, 255, 0, 0.25);
+    }
+    .monitor-qr-label {
+      font-size: 11px;
+      color: #00aa22;
+    }
+
+    /* スマホ閲覧最適化 */
+    @media (max-width: 768px) {
+      html, body {
+        background-attachment: scroll;
+      }
+      .wrap {
+        padding: 28px 14px 64px;
+      }
+      .monitor-btn {
+        display: block;
+        width: 100%;
+        padding: 13px 16px;
+        font-size: 0.9rem;
+      }
+    }
+    @media (max-width: 540px) {
+      .card-test-flow {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .card-link-btn-sub,
+      .card-link-btn-primary {
+        text-align: center;
+        width: 100%;
+      }
+      .card-test-qr {
+        margin-top: 4px;
+      }
+      .card-test-qr img {
+        width: 96px;
+        height: 96px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -570,8 +760,6 @@
       <p class="brand-desc" lang="en">Experimental App Development &amp; Creative Studio</p>
       <p class="brand-desc">日本より AI をこめて</p>
     </header>
-
-    <!-- ↓ここから移動してきたセクション↓ -->
 
     <!-- 専門用語ゼロの先行モニター募集セクション -->
     <section class="monitor-invite-section">
@@ -588,21 +776,24 @@
         <div class="monitor-steps">
           <div class="step-item">
             <span class="step-num">1</span>
-            <span>下のボタンから先行モニターに参加する（Googleグループ）</span>
+            <span>下のボタンから「先行プレイに登録（初回のみ / Googleグループへ登録）」する</span>
           </div>
           <div class="step-item">
             <span class="step-num">2</span>
-            <span>各アプリ欄の「テスト参加者用URL」または「Google Playで開く」からアプリをダウンロードして遊んでみる</span>
+            <span>各アプリ欄の「② 登録後DL」からアプリをダウンロードして遊んでみる</span>
           </div>
         </div>
 
         <div class="monitor-action">
-          <!-- ※ここにGoogleグループの参加用URL（または参加受付用リンク）を挿入してください -->
-          <a href="https://groups.google.com/g/bonsaiproject2026/about" class="monitor-btn" target="_blank" rel="noopener">
-            👉 【だれでもOK】先行モニターに参加してみる（無料・いつでもやめられます）
+          <a href="https://groups.google.com/g/bonsaiproject2026/" class="monitor-btn" target="_blank" rel="noopener noreferrer">
+            👉 先行プレイに登録（初回のみ / Googleグループへ登録）
           </a>
         </div>
-        <p class="monitor-note">※Googleアカウントでログインして参加する簡単な仕組みになっています。</p>
+        <div class="monitor-qr-wrap">
+          <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" class="monitor-qr" onerror="this.parentElement.style.display='none';">
+          <span class="monitor-qr-label">PCでご覧の方はこちら（初回のみ・スマホ用QR）</span>
+        </div>
+        <p class="monitor-note">※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。</p>
       </div>
     </section>
 
@@ -651,11 +842,12 @@
       </div>
     </section>
 
-    <!-- ↑ここまで↑ -->
-
     <!-- プロダクト・アプリ一覧 -->
     <section id="applications" aria-labelledby="heading-apps">
       <h2 id="heading-apps">Made in Japan APPLICATIONS</h2>
+      <p class="apps-guide-note">
+        ※ 各アプリを試すには、まず「① 先行プレイに登録（初回のみ）」を完了してください。「② 登録後DL」を開いたら、初回は画面内の「テスターになる」をタップしてダウンロードへ進めます。
+      </p>
 
       <article class="app-card">
         <h3><a href="https://mizotan.github.io/ghostsearchcamera/">Ghost Search Camera - ゴーストサーチカメラ</a></h3>
@@ -670,14 +862,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/ghostsearchcamera/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/jp.bonsai.ghostsearchcamera">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.ghostsearchcamera">Google Playで開く</a>
-          <img src="qr_gsc9.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_gsc9.png" alt="Ghost Search Camera 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -694,14 +893,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/halloweenluckydraw/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.halloweenluckydraw">Google Playで開く</a>
-          <img src="qr_hld.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_hld.png" alt="Halloween lucky draw 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -717,14 +923,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/daphne/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsaiproject.daphne">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsaiproject.daphne">Google Playで開く</a>
-          <img src="qr_daphne.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsaiproject.daphne" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_daphne.png" alt="Daphne ~ Flowers Human 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -741,14 +954,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/pipo98/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsai.pipo98">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsai.pipo98">Google Playで開く</a>
-          <img src="qr_pipo98.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsai.pipo98" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_pipo98.png" alt="Pi-po Ver.98 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -765,14 +985,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/citypoptune/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsai.cpt">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsai.cpt">Google Playで開く</a>
-          <img src="qr_cpt.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsai.cpt" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_cpt.png" alt="City Pop Tune 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -789,14 +1016,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/youkai100/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsai.y100">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsai.y100">Google Playで開く</a>
-          <img src="qr_y100.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;" onerror="this.style.display='none';">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsai.y100" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_y100.png" alt="妖怪百物語 百鬼夜行 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -813,14 +1047,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/omp/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsai.omp">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsai.omp">Google Playで開く</a>
-          <img src="qr_omp.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;" onerror="this.style.display='none';">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsai.omp" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_omp.png" alt="Onomatopoeia Station 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
 
@@ -837,14 +1078,21 @@
           <a class="card-link-btn" href="https://mizotan.github.io/tdm/">
             Official Page (公式HP) →
           </a>
-          <span class="badge-status">Google Play Release: Coming Soon</span>
+          <span class="badge-status">先行テスト中（クローズドテスト）</span>
         </div>
-        <div class="card-actions">
-          <a class="card-link-btn" href="https://play.google.com/apps/testing/com.bonsai.tdm">
-            For Closed Testers (テスト参加者用URL) →
-          </a>
-          <a class="card-link-btn" href="https://play.google.com/store/apps/details?id=com.bonsai.tdm">Google Playで開く</a>
-          <img src="qr_tdm.png" alt="参加者スマホ用QRコード" style="width: 150px; height: 150px; vertical-align: middle; margin-left: 10px;" onerror="this.style.display='none';">
+        <div class="card-test-flow">
+          <div class="card-test-buttons">
+            <a class="card-link-btn-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="card-link-btn-primary" href="https://play.google.com/apps/testing/com.bonsai.tdm" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="card-test-qr">
+            <img src="qr_tdm.png" alt="タダノメモナリ 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="card-test-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
       </article>
     </section>
@@ -878,9 +1126,9 @@
           <li><span class="update-date">[2026.11.14]</span>「City Pop Tune」クローズドテストのリンクを公開しました。</li>
           <li><span class="update-date">[2026.11.06]</span>「アプリテスター用リンク」を公開しました。</li>
           <li><span class="update-date">[2026.11.06]</span>「City Pop Tune」公式紹介ページを公開しました。</li>
-          <li><span class="update-date">[2026.10.31]</span>Legal Policies by Languageページを改訂版を公開しました。</li>
-          <li><span class="update-date">[2026.10.31]</span>「Pi-po ver.98」公式紹介ページを公開しました。</li>
-          <li><span class="update-date">[2026.10.16]</span>「daphne」公式紹介ページを公開しました。</li>
+          <li><span class="update-date">[2026.10.31]</span>Legal Policies by Languageページの改訂版を公開しました。</li>
+          <li><span class="update-date">[2026.10.31]</span>「Pi-po Ver.98」公式紹介ページを公開しました。</li>
+          <li><span class="update-date">[2026.10.16]</span>「Daphne」公式紹介ページを公開しました。</li>
           <li><span class="update-date">[2026.10.15]</span>公式ポータルサイトの背景ビジュアル＆UIをアップデートしました。</li>
           <li><span class="update-date">[2026.10.12]</span>「Halloween lucky draw」Google Play ストア公開準備を完了しました。</li>
           <li><span class="update-date">[2026.10.08]</span>「Halloween lucky draw」公式紹介ページを公開しました。</li>
@@ -909,14 +1157,14 @@
     <footer>
       <br>
       作成中のAndroidアプリの先行モニターにご協力いただきありがとうございます！<br>
-      アプリは無料アプリ（広告支援型アプリ）として提供されています。<br>
-      アプリ内では広告配信および効果測定を目的として、端末の広告ID（AAID）を自動的に収集・利用することがあります。<br>
+      多くのアプリは無料アプリ（広告支援型）として提供しています（※「タダノメモナリ」など一部アプリは広告なし・完全オフラインでデータ収集を行いません）。<br>
+      広告対応アプリ内では、広告配信および効果測定を目的として端末の広告ID（AAID）を自動的に収集・利用することがあります。<br>
       <br>
       <span class="en-sub" lang="en">
-        Free App (Ad-supported). Within the app, your device's Advertising ID (AAID) may be automatically collected and used to deliver relevant ads and measure their performance.<br>
+        Most apps are free (ad-supported; some apps such as memo-nari are completely ad-free and offline with zero data collection). Within ad-supported apps, your device's Advertising ID (AAID) may be automatically collected and used to deliver relevant ads and measure their performance.<br>
       </span>
       <br>
-      bonsai.project.2026@gmail.com.
+      bonsai.project.2026@gmail.com
     </footer>
 
   </main>
